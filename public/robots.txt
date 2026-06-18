@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drive-love-deals.lovable.app/sitemap.xml
